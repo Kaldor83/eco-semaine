@@ -1,0 +1,87 @@
+{
+  "annee": 2026,
+  "periode": "Semaine du 7 au 13 décembre 2026",
+  "publie": "7 décembre 2026",
+  "sources": [
+    "DG Trésor",
+    "Eurostat",
+    "INSEE",
+    "Ministère de l’Économie"
+  ],
+  "reperes": [
+    {
+      "chiffre": "0,4 %",
+      "unite": "variation du PIB, zone euro",
+      "titre": "Le PIB est stable en zone euro",
+      "explication": "La croissance mesure l’évolution de la production de biens et services. Ce repère permet de situer le rythme de l’activité économique.",
+      "notion": "Croissance",
+      "theme": "Thème 1",
+      "theme_titre": "Produire et mesurer la richesse",
+      "question": "Pourquoi additionne-t-on les valeurs ajoutées plutôt que les chiffres d’affaires pour calculer le PIB ?",
+      "reponse": "Additionner les chiffres d’affaires compterait plusieurs fois les consommations intermédiaires. La valeur ajoutée mesure uniquement la richesse réellement créée.",
+      "source": "Eurostat",
+      "date": "7 décembre 2026",
+      "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
+    },
+    {
+      "chiffre": "0,4 %",
+      "unite": "évolution de la consommation, zone euro",
+      "titre": "La consommation progresse de 0,4 % en zone euro",
+      "explication": "La consommation des ménages constitue une composante majeure de la demande. Son évolution peut soutenir ou freiner l’activité.",
+      "notion": "Consommation",
+      "theme": "",
+      "theme_titre": "",
+      "question": "Pourquoi une baisse de la consommation peut-elle rapidement affecter les entreprises ?",
+      "reponse": "Une baisse de la consommation réduit les ventes des entreprises, qui peuvent alors diminuer leur production, leurs investissements ou leurs recrutements.",
+      "source": "Eurostat",
+      "date": "4 décembre 2026",
+      "url": "https://ec.europa.eu/eurostat/product?code=4-04122026-ap"
+    },
+    {
+      "chiffre": "+2,2 %",
+      "unite": "évolution de la production, France",
+      "titre": "La production industrielle progresse de +2,2 % en France",
+      "explication": "La production renseigne sur l’activité réalisée dans les différents secteurs. Ses variations donnent une indication sur la conjoncture.",
+      "notion": "Production",
+      "theme": "Thème 1",
+      "theme_titre": "Produire et mesurer la richesse",
+      "question": "Comment une entreprise peut-elle produire davantage avec les mêmes ressources ?",
+      "reponse": "Elle peut améliorer sa productivité grâce à une meilleure organisation, de nouveaux équipements, des technologies ou des compétences plus efficaces.",
+      "source": "INSEE",
+      "date": "4 décembre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/9180144"
+    }
+  ],
+  "breves": [
+    {
+      "titre": "The Digital Sector: the Main Factor Behind the France-US Productivity Gap",
+      "resume": "The France-US gap in hourly productivity growth was 0.6 pp/year from 1997 to 2019. The sole reason for this difference is lower productivity in France’s digital sectors among both digital technology-producing sectors and digital-intensive sectors.",
+      "notion": "Productivité",
+      "theme": "Thème 1",
+      "theme_titre": "Produire et mesurer la richesse",
+      "source": "DG Trésor",
+      "date": "1 septembre 2027",
+      "url": "https://www.tresor.economie.gouv.fr/Articles/2027/09/01/the-digital-sector-the-main-factor-behind-the-france-us-productivity-gap"
+    },
+    {
+      "titre": "Entreprises : vos principales échéances du mois",
+      "resume": "L’année est marquée par plusieurs dates clés pour les entreprises. Paiement de la TVA et de l’impôt sur les sociétés, déclaration sociale nominative… Pour vous aider à y voir plus clair, retrouvez les principales échéances fiscales et sociales du mois.",
+      "notion": "Entreprises",
+      "theme": "Thème 1",
+      "theme_titre": "Produire et mesurer la richesse",
+      "source": "Ministère de l’Économie",
+      "date": "1 décembre 2026",
+      "url": "https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/limpot-sur-les-benefices-ir-et/entreprises-vos-principales-echeances-du-mois"
+    },
+    {
+      "titre": "4e édition du Salon de l’emploi et de la mobilité : Bercy recrute",
+      "resume": "Les ministères économiques et financiers ont organisé la quatrième édition du Salon de l’emploi et de la mobilité, le jeudi 26 novembre à Bercy, dans le hall Bérégovoy.",
+      "notion": "Emploi et chômage",
+      "theme": "Thème 4",
+      "theme_titre": "Emploi, chômage et salaires",
+      "source": "Ministère de l’Économie",
+      "date": "4 décembre 2026",
+      "url": "https://www.economie.gouv.fr/actualites/salon-bercy-recrute-2026"
+    }
+  ]
+}

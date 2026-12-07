@@ -1,55 +1,55 @@
 {
   "annee": 2026,
-  "periode": "Semaine du 30 novembre au 6 décembre 2026",
-  "publie": "30 novembre 2026",
+  "periode": "Semaine du 7 au 13 décembre 2026",
+  "publie": "7 décembre 2026",
   "sources": [
-    "BCE",
     "DG Trésor",
+    "Eurostat",
     "INSEE",
     "Ministère de l’Économie"
   ],
   "reperes": [
     {
-      "chiffre": "2,9 %",
-      "unite": "inflation, France",
-      "titre": "L’inflation remonte à 2,9 % en France",
-      "explication": "L’inflation mesure l’évolution générale des prix. Son rythme influence notamment le pouvoir d’achat et les coûts des entreprises.",
-      "notion": "Inflation",
-      "theme": "Thème 3",
-      "theme_titre": "Comprendre l’inflation",
-      "question": "Comment une demande très dynamique peut-elle provoquer de l’inflation ?",
-      "reponse": "Si la demande progresse plus vite que les capacités de production, les entreprises peuvent augmenter leurs prix.",
-      "source": "INSEE",
-      "date": "27 novembre 2026",
-      "url": "https://www.insee.fr/fr/statistiques/9161375"
-    },
-    {
-      "chiffre": "-0,2 %",
-      "unite": "variation du PIB, France",
-      "titre": "Le PIB recule de 0,2 % en France",
+      "chiffre": "0,4 %",
+      "unite": "variation du PIB, zone euro",
+      "titre": "Le PIB est stable en zone euro",
       "explication": "La croissance mesure l’évolution de la production de biens et services. Ce repère permet de situer le rythme de l’activité économique.",
       "notion": "Croissance",
       "theme": "Thème 1",
       "theme_titre": "Produire et mesurer la richesse",
-      "question": "Pourquoi distingue-t-on le PIB en valeur du PIB en volume ?",
-      "reponse": "Le PIB en valeur varie avec les quantités produites mais aussi avec les prix. Le PIB en volume neutralise l’effet des prix pour mesurer l’évolution réelle de la production.",
-      "source": "INSEE",
-      "date": "27 novembre 2026",
-      "url": "https://www.insee.fr/fr/statistiques/9165918"
+      "question": "Pourquoi additionne-t-on les valeurs ajoutées plutôt que les chiffres d’affaires pour calculer le PIB ?",
+      "reponse": "Additionner les chiffres d’affaires compterait plusieurs fois les consommations intermédiaires. La valeur ajoutée mesure uniquement la richesse réellement créée.",
+      "source": "Eurostat",
+      "date": "7 décembre 2026",
+      "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
     },
     {
-      "chiffre": "-0,9 %",
-      "unite": "évolution de la consommation, France",
-      "titre": "La consommation est stable en France",
+      "chiffre": "0,4 %",
+      "unite": "évolution de la consommation, zone euro",
+      "titre": "La consommation progresse de 0,4 % en zone euro",
       "explication": "La consommation des ménages constitue une composante majeure de la demande. Son évolution peut soutenir ou freiner l’activité.",
       "notion": "Consommation",
       "theme": "",
       "theme_titre": "",
       "question": "Pourquoi une baisse de la consommation peut-elle rapidement affecter les entreprises ?",
       "reponse": "Une baisse de la consommation réduit les ventes des entreprises, qui peuvent alors diminuer leur production, leurs investissements ou leurs recrutements.",
+      "source": "Eurostat",
+      "date": "4 décembre 2026",
+      "url": "https://ec.europa.eu/eurostat/product?code=4-04122026-ap"
+    },
+    {
+      "chiffre": "+2,2 %",
+      "unite": "évolution de la production, France",
+      "titre": "La production industrielle progresse de +2,2 % en France",
+      "explication": "La production renseigne sur l’activité réalisée dans les différents secteurs. Ses variations donnent une indication sur la conjoncture.",
+      "notion": "Production",
+      "theme": "Thème 1",
+      "theme_titre": "Produire et mesurer la richesse",
+      "question": "Comment une entreprise peut-elle produire davantage avec les mêmes ressources ?",
+      "reponse": "Elle peut améliorer sa productivité grâce à une meilleure organisation, de nouveaux équipements, des technologies ou des compétences plus efficaces.",
       "source": "INSEE",
-      "date": "27 novembre 2026",
-      "url": "https://www.insee.fr/fr/statistiques/9164347"
+      "date": "4 décembre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/9180144"
     }
   ],
   "breves": [
@@ -64,24 +64,24 @@
       "url": "https://www.tresor.economie.gouv.fr/Articles/2027/09/01/the-digital-sector-the-main-factor-behind-the-france-us-productivity-gap"
     },
     {
-      "titre": "Choose France - Édition France 2026 : 42,5 milliards d’euros d’investissements annoncés par les entreprises françaises",
-      "resume": "La deuxième édition de Choose France - Édition France, organisée le 23 novembre 2026 à Paris, a mis à l'honneur les entreprises françaises qui investissent dans les territoires.",
+      "titre": "Entreprises : vos principales échéances du mois",
+      "resume": "L’année est marquée par plusieurs dates clés pour les entreprises. Paiement de la TVA et de l’impôt sur les sociétés, déclaration sociale nominative… Pour vous aider à y voir plus clair, retrouvez les principales échéances fiscales et sociales du mois.",
       "notion": "Entreprises",
       "theme": "Thème 1",
       "theme_titre": "Produire et mesurer la richesse",
       "source": "Ministère de l’Économie",
-      "date": "24 novembre 2026",
-      "url": "https://www.economie.gouv.fr/actualites/choose-france-edition-france-2026-425-milliards-deuros-dinvestissements-annonces-par-les-entreprises-francaises"
+      "date": "1 décembre 2026",
+      "url": "https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/limpot-sur-les-benefices-ir-et/entreprises-vos-principales-echeances-du-mois"
     },
     {
-      "titre": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
-      "resume": "",
-      "notion": "Taux d’intérêt",
-      "theme": "Thème 2",
-      "theme_titre": "Investir et financer les projets",
-      "source": "BCE",
-      "date": "27 novembre 2026",
-      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html"
+      "titre": "4e édition du Salon de l’emploi et de la mobilité : Bercy recrute",
+      "resume": "Les ministères économiques et financiers ont organisé la quatrième édition du Salon de l’emploi et de la mobilité, le jeudi 26 novembre à Bercy, dans le hall Bérégovoy.",
+      "notion": "Emploi et chômage",
+      "theme": "Thème 4",
+      "theme_titre": "Emploi, chômage et salaires",
+      "source": "Ministère de l’Économie",
+      "date": "4 décembre 2026",
+      "url": "https://www.economie.gouv.fr/actualites/salon-bercy-recrute-2026"
     }
   ]
 }
