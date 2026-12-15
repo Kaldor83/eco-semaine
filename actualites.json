@@ -1,14 +1,27 @@
 {
   "annee": 2026,
-  "periode": "Semaine du 7 au 13 décembre 2026",
-  "publie": "7 décembre 2026",
+  "periode": "Semaine du 14 au 20 décembre 2026",
+  "publie": "15 décembre 2026",
   "sources": [
-    "DG Trésor",
     "Eurostat",
     "INSEE",
     "Ministère de l’Économie"
   ],
   "reperes": [
+    {
+      "chiffre": "2,8 %",
+      "unite": "inflation, France",
+      "titre": "L’inflation remonte à 2,8 % en France",
+      "explication": "L’inflation mesure l’évolution générale des prix. Son rythme influence notamment le pouvoir d’achat et les coûts des entreprises.",
+      "notion": "Inflation",
+      "theme": "Thème 3",
+      "theme_titre": "Comprendre l’inflation",
+      "question": "Pourquoi un ralentissement de l’inflation ne signifie-t-il pas que les prix baissent ?",
+      "reponse": "Les prix continuent d’augmenter, mais moins vite. Ils ne diminuent en moyenne que si le taux d’inflation devient négatif.",
+      "source": "INSEE",
+      "date": "11 décembre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/9189458"
+    },
     {
       "chiffre": "0,4 %",
       "unite": "variation du PIB, zone euro",
@@ -17,8 +30,8 @@
       "notion": "Croissance",
       "theme": "Thème 1",
       "theme_titre": "Produire et mesurer la richesse",
-      "question": "Pourquoi additionne-t-on les valeurs ajoutées plutôt que les chiffres d’affaires pour calculer le PIB ?",
-      "reponse": "Additionner les chiffres d’affaires compterait plusieurs fois les consommations intermédiaires. La valeur ajoutée mesure uniquement la richesse réellement créée.",
+      "question": "Une hausse du PIB signifie-t-elle nécessairement une hausse du bien-être ?",
+      "reponse": "Non. Le PIB mesure la production, mais pas directement la qualité de vie, les inégalités, la répartition des revenus ou les effets environnementaux.",
       "source": "Eurostat",
       "date": "7 décembre 2026",
       "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
@@ -36,52 +49,28 @@
       "source": "Eurostat",
       "date": "4 décembre 2026",
       "url": "https://ec.europa.eu/eurostat/product?code=4-04122026-ap"
-    },
-    {
-      "chiffre": "+2,2 %",
-      "unite": "évolution de la production, France",
-      "titre": "La production industrielle progresse de +2,2 % en France",
-      "explication": "La production renseigne sur l’activité réalisée dans les différents secteurs. Ses variations donnent une indication sur la conjoncture.",
-      "notion": "Production",
-      "theme": "Thème 1",
-      "theme_titre": "Produire et mesurer la richesse",
-      "question": "Comment une entreprise peut-elle produire davantage avec les mêmes ressources ?",
-      "reponse": "Elle peut améliorer sa productivité grâce à une meilleure organisation, de nouveaux équipements, des technologies ou des compétences plus efficaces.",
-      "source": "INSEE",
-      "date": "4 décembre 2026",
-      "url": "https://www.insee.fr/fr/statistiques/9180144"
     }
   ],
   "breves": [
     {
-      "titre": "The Digital Sector: the Main Factor Behind the France-US Productivity Gap",
-      "resume": "The France-US gap in hourly productivity growth was 0.6 pp/year from 1997 to 2019. The sole reason for this difference is lower productivity in France’s digital sectors among both digital technology-producing sectors and digital-intensive sectors.",
-      "notion": "Productivité",
-      "theme": "Thème 1",
-      "theme_titre": "Produire et mesurer la richesse",
-      "source": "DG Trésor",
-      "date": "1 septembre 2027",
-      "url": "https://www.tresor.economie.gouv.fr/Articles/2027/09/01/the-digital-sector-the-main-factor-behind-the-france-us-productivity-gap"
-    },
-    {
-      "titre": "Entreprises : vos principales échéances du mois",
-      "resume": "L’année est marquée par plusieurs dates clés pour les entreprises. Paiement de la TVA et de l’impôt sur les sociétés, déclaration sociale nominative… Pour vous aider à y voir plus clair, retrouvez les principales échéances fiscales et sociales du mois.",
+      "titre": "ETIncelles, un programme pour accompagner 400 PME dans leur développement",
+      "resume": "Lancé en novembre 2023 à l’Élysée, le programme ETIncelles est né d’un constat simple : le nombre d’Entreprises de Taille Intermédiaire (ETI) en France est encore faible en comparaison avec les pays voisins.",
       "notion": "Entreprises",
       "theme": "Thème 1",
       "theme_titre": "Produire et mesurer la richesse",
       "source": "Ministère de l’Économie",
-      "date": "1 décembre 2026",
-      "url": "https://www.economie.gouv.fr/entreprises/gerer-sa-fiscalite-et-ses-impots/limpot-sur-les-benefices-ir-et/entreprises-vos-principales-echeances-du-mois"
+      "date": "10 décembre 2026",
+      "url": "https://www.economie.gouv.fr/actualites/etincelles-un-programme-pour-accompagner-400-pme-dans-leur-developpement"
     },
     {
-      "titre": "4e édition du Salon de l’emploi et de la mobilité : Bercy recrute",
-      "resume": "Les ministères économiques et financiers ont organisé la quatrième édition du Salon de l’emploi et de la mobilité, le jeudi 26 novembre à Bercy, dans le hall Bérégovoy.",
-      "notion": "Emploi et chômage",
-      "theme": "Thème 4",
-      "theme_titre": "Emploi, chômage et salaires",
+      "titre": "Comment bénéficier du chèque énergie ?",
+      "resume": "Le chèque énergie est versé chaque année à plusieurs millions de ménages modestes afin de les aider à payer les dépenses d'énergie de leur logement.",
+      "notion": "Énergie",
+      "theme": "Thème 3",
+      "theme_titre": "Comprendre l’inflation",
       "source": "Ministère de l’Économie",
-      "date": "4 décembre 2026",
-      "url": "https://www.economie.gouv.fr/actualites/salon-bercy-recrute-2026"
+      "date": "9 décembre 2026",
+      "url": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/comment-beneficier-du-cheque-energie"
     }
   ]
 }
