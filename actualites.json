@@ -1,76 +1,87 @@
 {
   "annee": 2026,
-  "periode": "Semaine du 14 au 20 décembre 2026",
-  "publie": "15 décembre 2026",
+  "periode": "Semaine du 21 au 27 décembre 2026",
+  "publie": "21 décembre 2026",
   "sources": [
+    "BCE",
     "Eurostat",
     "INSEE",
     "Ministère de l’Économie"
   ],
   "reperes": [
     {
-      "chiffre": "2,8 %",
-      "unite": "inflation, France",
-      "titre": "L’inflation remonte à 2,8 % en France",
-      "explication": "L’inflation mesure l’évolution générale des prix. Son rythme influence notamment le pouvoir d’achat et les coûts des entreprises.",
-      "notion": "Inflation",
-      "theme": "Thème 3",
-      "theme_titre": "Comprendre l’inflation",
-      "question": "Pourquoi un ralentissement de l’inflation ne signifie-t-il pas que les prix baissent ?",
-      "reponse": "Les prix continuent d’augmenter, mais moins vite. Ils ne diminuent en moyenne que si le taux d’inflation devient négatif.",
-      "source": "INSEE",
-      "date": "11 décembre 2026",
-      "url": "https://www.insee.fr/fr/statistiques/9189458"
-    },
-    {
-      "chiffre": "0,4 %",
-      "unite": "variation du PIB, zone euro",
-      "titre": "Le PIB est stable en zone euro",
+      "chiffre": "119,6 %",
+      "unite": "variation du PIB, France",
+      "titre": "Le PIB progresse de 119,6 % en France",
       "explication": "La croissance mesure l’évolution de la production de biens et services. Ce repère permet de situer le rythme de l’activité économique.",
       "notion": "Croissance",
       "theme": "Thème 1",
       "theme_titre": "Produire et mesurer la richesse",
-      "question": "Une hausse du PIB signifie-t-elle nécessairement une hausse du bien-être ?",
-      "reponse": "Non. Le PIB mesure la production, mais pas directement la qualité de vie, les inégalités, la répartition des revenus ou les effets environnementaux.",
-      "source": "Eurostat",
-      "date": "7 décembre 2026",
-      "url": "https://ec.europa.eu/eurostat/product?code=2-07122026-ap"
+      "question": "Quelle différence faut-il faire entre le PIB et la croissance économique ?",
+      "reponse": "Le PIB mesure la richesse produite sur une période. La croissance mesure l’évolution du PIB en volume entre deux périodes.",
+      "source": "INSEE",
+      "date": "18 décembre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/9203481"
     },
     {
-      "chiffre": "0,4 %",
-      "unite": "évolution de la consommation, zone euro",
-      "titre": "La consommation progresse de 0,4 % en zone euro",
-      "explication": "La consommation des ménages constitue une composante majeure de la demande. Son évolution peut soutenir ou freiner l’activité.",
-      "notion": "Consommation",
-      "theme": "",
-      "theme_titre": "",
-      "question": "Pourquoi une baisse de la consommation peut-elle rapidement affecter les entreprises ?",
-      "reponse": "Une baisse de la consommation réduit les ventes des entreprises, qui peuvent alors diminuer leur production, leurs investissements ou leurs recrutements.",
+      "chiffre": "3,7 %",
+      "unite": "inflation, zone euro",
+      "titre": "L’inflation ralentit à 3,7 % en zone euro",
+      "explication": "L’inflation mesure l’évolution générale des prix. Son rythme influence notamment le pouvoir d’achat et les coûts des entreprises.",
+      "notion": "Inflation",
+      "theme": "Thème 3",
+      "theme_titre": "Comprendre l’inflation",
+      "question": "Comment une hausse des coûts de production peut-elle provoquer de l’inflation ?",
+      "reponse": "Les entreprises peuvent répercuter une partie de la hausse de leurs coûts dans leurs prix de vente.",
       "source": "Eurostat",
-      "date": "4 décembre 2026",
-      "url": "https://ec.europa.eu/eurostat/product?code=4-04122026-ap"
+      "date": "17 décembre 2026",
+      "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap"
+    },
+    {
+      "chiffre": "0,2 %",
+      "unite": "évolution de la production, zone euro",
+      "titre": "La production industrielle est stable en zone euro",
+      "explication": "La production renseigne sur l’activité réalisée dans les différents secteurs. Ses variations donnent une indication sur la conjoncture.",
+      "notion": "Production",
+      "theme": "Thème 1",
+      "theme_titre": "Produire et mesurer la richesse",
+      "question": "Pourquoi une hausse de la production n’entraîne-t-elle pas toujours une hausse équivalente de la valeur ajoutée ?",
+      "reponse": "Parce que l’entreprise peut utiliser davantage de consommations intermédiaires. La richesse créée dépend de la valeur ajoutée, pas seulement du niveau de production.",
+      "source": "Eurostat",
+      "date": "15 décembre 2026",
+      "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
     }
   ],
   "breves": [
     {
-      "titre": "ETIncelles, un programme pour accompagner 400 PME dans leur développement",
-      "resume": "Lancé en novembre 2023 à l’Élysée, le programme ETIncelles est né d’un constat simple : le nombre d’Entreprises de Taille Intermédiaire (ETI) en France est encore faible en comparaison avec les pays voisins.",
-      "notion": "Entreprises",
-      "theme": "Thème 1",
-      "theme_titre": "Produire et mesurer la richesse",
-      "source": "Ministère de l’Économie",
-      "date": "10 décembre 2026",
-      "url": "https://www.economie.gouv.fr/actualites/etincelles-un-programme-pour-accompagner-400-pme-dans-leur-developpement"
+      "titre": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "resume": "",
+      "notion": "Taux d’intérêt",
+      "theme": "Thème 2",
+      "theme_titre": "Investir et financer les projets",
+      "source": "BCE",
+      "date": "18 décembre 2026",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
     },
     {
-      "titre": "Comment bénéficier du chèque énergie ?",
-      "resume": "Le chèque énergie est versé chaque année à plusieurs millions de ménages modestes afin de les aider à payer les dépenses d'énergie de leur logement.",
+      "titre": "Participation du public sur la demande de prolongation de la concession d’hydrocarbures de Coulommes-Vaucourtois (Seine-et-Marne), à la société SPPE SAS",
+      "resume": "Une participation du public par voie électronique est ouverte du 15 juin au 15 juillet 2026 sur la demande de prolongation de la concession de mines d’hydrocarbures liquides ou gazeux, dite « Concession de Coulommes-Vaucourtois », au profit de la Société Pétrolière…",
       "notion": "Énergie",
       "theme": "Thème 3",
       "theme_titre": "Comprendre l’inflation",
       "source": "Ministère de l’Économie",
-      "date": "9 décembre 2026",
-      "url": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/comment-beneficier-du-cheque-energie"
+      "date": "21 décembre 2026",
+      "url": "https://www.economie.gouv.fr/actualites/participation-du-public-sur-la-demande-de-prolongation-de-la-concession-dhydrocarbures-de-coulommes-vaucourtois-seine-et-marne-la-societe"
+    },
+    {
+      "titre": "Philip R. Lane: The December 2026 monetary policy decision",
+      "resume": "",
+      "notion": "Taux d’intérêt",
+      "theme": "Thème 2",
+      "theme_titre": "Investir et financer les projets",
+      "source": "BCE",
+      "date": "21 décembre 2026",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
     }
   ]
 }
