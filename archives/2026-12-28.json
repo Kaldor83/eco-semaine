@@ -1,0 +1,87 @@
+{
+  "annee": 2026,
+  "periode": "Semaine du 28 décembre au 3 janvier 2027",
+  "publie": "28 décembre 2026",
+  "sources": [
+    "BCE",
+    "Eurostat",
+    "INSEE",
+    "Ministère de l’Économie"
+  ],
+  "reperes": [
+    {
+      "chiffre": "119,6 %",
+      "unite": "variation du PIB, France",
+      "titre": "Le PIB progresse de 119,6 % en France",
+      "explication": "La croissance mesure l’évolution de la production de biens et services. Ce repère permet de situer le rythme de l’activité économique.",
+      "notion": "Croissance",
+      "theme": "Thème 1",
+      "theme_titre": "Produire et mesurer la richesse",
+      "question": "Pourquoi distingue-t-on le PIB en valeur du PIB en volume ?",
+      "reponse": "Le PIB en valeur varie avec les quantités produites mais aussi avec les prix. Le PIB en volume neutralise l’effet des prix pour mesurer l’évolution réelle de la production.",
+      "source": "INSEE",
+      "date": "18 décembre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/9203481"
+    },
+    {
+      "chiffre": "3,7 %",
+      "unite": "inflation, zone euro",
+      "titre": "L’inflation ralentit à 3,7 % en zone euro",
+      "explication": "L’inflation mesure l’évolution générale des prix. Son rythme influence notamment le pouvoir d’achat et les coûts des entreprises.",
+      "notion": "Inflation",
+      "theme": "Thème 3",
+      "theme_titre": "Comprendre l’inflation",
+      "question": "Comment une demande très dynamique peut-elle provoquer de l’inflation ?",
+      "reponse": "Si la demande progresse plus vite que les capacités de production, les entreprises peuvent augmenter leurs prix.",
+      "source": "Eurostat",
+      "date": "17 décembre 2026",
+      "url": "https://ec.europa.eu/eurostat/product?code=2-17122026-ap"
+    },
+    {
+      "chiffre": "0,2 %",
+      "unite": "évolution de la production, zone euro",
+      "titre": "La production industrielle est stable en zone euro",
+      "explication": "La production renseigne sur l’activité réalisée dans les différents secteurs. Ses variations donnent une indication sur la conjoncture.",
+      "notion": "Production",
+      "theme": "Thème 1",
+      "theme_titre": "Produire et mesurer la richesse",
+      "question": "Comment une baisse durable de la production peut-elle affecter l’emploi ?",
+      "reponse": "Si les entreprises produisent moins durablement, leurs besoins de travail peuvent diminuer. Elles peuvent alors réduire les recrutements ou les effectifs.",
+      "source": "Eurostat",
+      "date": "15 décembre 2026",
+      "url": "https://ec.europa.eu/eurostat/product?code=4-15122026-ap"
+    }
+  ],
+  "breves": [
+    {
+      "titre": "Philip R. Lane: The December 2026 monetary policy decision",
+      "resume": "",
+      "notion": "Taux d’intérêt",
+      "theme": "Thème 2",
+      "theme_titre": "Investir et financer les projets",
+      "source": "BCE",
+      "date": "21 décembre 2026",
+      "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
+    },
+    {
+      "titre": "Participation du public sur la demande de prolongation de la concession d’hydrocarbures de Coulommes-Vaucourtois (Seine-et-Marne), à la société SPPE SAS",
+      "resume": "Une participation du public par voie électronique est ouverte du 15 juin au 15 juillet 2026 sur la demande de prolongation de la concession de mines d’hydrocarbures liquides ou gazeux, dite « Concession de Coulommes-Vaucourtois », au profit de la Société Pétrolière…",
+      "notion": "Énergie",
+      "theme": "Thème 3",
+      "theme_titre": "Comprendre l’inflation",
+      "source": "Ministère de l’Économie",
+      "date": "21 décembre 2026",
+      "url": "https://www.economie.gouv.fr/actualites/participation-du-public-sur-la-demande-de-prolongation-de-la-concession-dhydrocarbures-de-coulommes-vaucourtois-seine-et-marne-la-societe"
+    },
+    {
+      "titre": "Tout savoir sur le taux d’intérêt légal",
+      "resume": "Le taux d’intérêt légal sert de référence pour calculer les pénalités en cas de retard de paiement auprès d’un créancier.",
+      "notion": "Taux d’intérêt",
+      "theme": "Thème 2",
+      "theme_titre": "Investir et financer les projets",
+      "source": "Ministère de l’Économie",
+      "date": "24 décembre 2026",
+      "url": "https://www.economie.gouv.fr/particuliers/gerer-mon-argent/emprunter-et-sassurer/tout-savoir-sur-le-taux-dinteret-legal"
+    }
+  ]
+}
